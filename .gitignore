@@ -7,3 +7,7 @@ logs/
 dist/
 build/
 .env
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
