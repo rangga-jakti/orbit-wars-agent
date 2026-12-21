@@ -1,10 +1,12 @@
 # Orbit Wars Agent
 
-A competitive game AI agent for the [Kaggle Orbit Wars](https://www.kaggle.com/competitions/orbit-wars)
+A competitive game agent for the [Kaggle Orbit Wars](https://www.kaggle.com/competitions/orbit-wars)
 competition, a real-time strategy game where players capture planets orbiting a sun in continuous
 2D space. The competition closed in June 2026; this repo is my final agent and analysis.
 
 **Competition:** 2,174 teams | 50,000 USD prize pool
+
+**Final result:** rating 301.8 on the last submission, after an early peak of 479.4 that did not hold as the field strengthened.
 
 ## Game Board
 
@@ -86,7 +88,7 @@ python test.py
 
 ## What I Learned
 
-- Game AI requires predicting future state, not reacting to current state
+- This game requires predicting future state, not reacting to current state
 - Iterative numerical methods handle moving-target problems better than closed-form solutions
 - Reading the game engine source code is essential, documentation alone is not enough
 - Elo-based leaderboards require many games to calibrate
